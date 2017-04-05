@@ -19,3 +19,6 @@ Any questions we need the client to answer can go here.
 
 - 4/4/2017
     - [ ] Clarify TODOS
+    - [ ] "Are alerts about the interactions, or just the next step within each interaction?"
+    - [ ] "Are there ever multiple 'next step' to be taken?"
+    - [ ] "Anything else for admin to adjust?"
