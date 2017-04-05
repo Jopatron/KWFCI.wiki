@@ -2,7 +2,7 @@
 
 ### 4/4/2017, Tuesday:
 12:00PM to 1:00PM, 1 hour  
-Class introduction to course.
+<Class introduction to course.>
 
 1:00PM to 1:30PM, 30 min  
 Meeting with team to discuss UI design further. Got ill partway through our meeting and had to head home.
