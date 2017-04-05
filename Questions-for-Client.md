@@ -22,3 +22,4 @@ Any questions we need the client to answer can go here.
     - [ ] "Are alerts about the interactions, or just the next step within each interaction?"
     - [ ] "Are there ever multiple 'next step' to be taken?"
     - [ ] "Anything else for admin to adjust?"
+    - [ ] Should we save alerts that are resolved, or delete them from database?
