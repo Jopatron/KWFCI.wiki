@@ -3,6 +3,11 @@
 nicolewedertz@kw.com  
 tdye@kw.com
 
+### Office Location
+
+2644 Suzanne Way, Number 100  
+Eugene, OR
+
 
 ## Design Sample
 http://www.in.gov/fssa/files/QualCheck.pdf
