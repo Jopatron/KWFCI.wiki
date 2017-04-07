@@ -17,5 +17,6 @@ https://github.com/thangchung/awesome-dotnet-core
 
 https://github.com/jstedfast/MailKit
  - look into this for mass emailing
+
 https://www.tinymce.com/features/
  - adding rich text format to textarea
