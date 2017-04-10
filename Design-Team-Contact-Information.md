@@ -1,5 +1,5 @@
 ### Patrick: 
-cell = (360) 507-1054, 
+cell = (360) 507-1054,   
 email = patrickbailey13@gmail.com
 
 ### Josh: 
