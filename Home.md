@@ -17,7 +17,7 @@ https://github.com/thangchung/awesome-dotnet-core
 
 [look into this for mass emailing](https://github.com/jstedfast/MailKit)
 
-[adding rich text format to textarea] (https://www.tinymce.com/features/)
+[adding rich text format to textarea](https://www.tinymce.com/features/)
 
 https://superuser.com/questions/602872/how-do-i-modify-my-git-bash-profile-in-windows
  - adding alias to make git commands faster
