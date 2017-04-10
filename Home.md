@@ -13,7 +13,7 @@ Eugene, OR
 http://www.in.gov/fssa/files/QualCheck.pdf
 
 ## Helpful Links
-https://github.com/thangchung/awesome-dotnet-core
+[A collection of awesome .NET Core frameworks, libraries, tools, resources and software](https://github.com/thangchung/awesome-dotnet-core)
 
 [look into this for mass emailing](https://github.com/jstedfast/MailKit)
 
