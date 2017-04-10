@@ -8,10 +8,6 @@ tdye@kw.com
 2644 Suzanne Way, Number 100  
 Eugene, OR
 
-
-## Design Sample
-http://www.in.gov/fssa/files/QualCheck.pdf
-
 ## Helpful Links
 [A collection of awesome .NET Core frameworks, libraries, tools, resources and software](https://github.com/thangchung/awesome-dotnet-core)
 
