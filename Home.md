@@ -15,6 +15,8 @@ http://www.in.gov/fssa/files/QualCheck.pdf
 ## Helpful Links
 https://github.com/thangchung/awesome-dotnet-core
 
+[look into this for mass emailing](https://github.com/jsteadfast/MailKit)
+
 https://github.com/jstedfast/MailKit
  - look into this for mass emailing
 
