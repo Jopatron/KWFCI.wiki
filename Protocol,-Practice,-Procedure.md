@@ -1,2 +1,3 @@
 - Branches start with the issue number
 - Use Pascal case for Property Names
+- All Interfaces begin with 'I'
