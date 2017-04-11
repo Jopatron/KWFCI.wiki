@@ -1,7 +1,7 @@
 ### Client Emails
 
-nicolewedertz@kw.com  
-tdye@kw.com
+Nicole - nicolewedertz@kw.com  
+Tom - tdye@kw.com
 
 ### Office Location
 
