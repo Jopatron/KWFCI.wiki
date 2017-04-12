@@ -1,3 +1,4 @@
+- Always run `git pull origin master` from the master branch before creating a new branch
 - Branches start with the issue number
 - Use Pascal case for Property Names
 - All Interfaces begin with 'I'
