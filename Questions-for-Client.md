@@ -14,14 +14,14 @@ Any questions we need the client to answer can go here.
     - Archiving mass emails would be helpful.
 
 - 4/3/2017
-    - [ ] Is there a local email server that is used for internal emails?
+    - [X] Is there a local email server that is used for internal emails?
         - if so...who can we talk to about getting access to it in order to test sending emails?
 
 - 4/4/2017
-    - [ ] Clarify TODOS/Tasks
-    - [ ] "Are alerts about the interactions, or just the next step within each interaction?"
-    - [ ] "Are there ever multiple 'next step' to be taken?"
-    - [ ] "Anything else for admin to adjust?", user stories for admin.
-    - [ ] How to resolve an alert. Expire after certain amount of time? Button to "resolve" it?
-    - [ ] Should we save alerts that are resolved, or delete them from database?
-    - [ ] Any value in a "snooze button" for alerts? 24 hour snooze? 1 hour snooze? Or just have "edit" available?
+    - [X] Clarify TODOS/Tasks
+    - [X] "Are alerts about the interactions, or just the next step within each interaction?"
+    - [X] "Are there ever multiple 'next step' to be taken?"
+    - [X] "Anything else for admin to adjust?", user stories for admin.
+    - [X] How to resolve an alert. Expire after certain amount of time? Button to "resolve" it?
+    - [X] Should we save alerts that are resolved, or delete them from database?
+    - [X] Any value in a "snooze button" for alerts? 24 hour snooze? 1 hour snooze? Or just have "edit" available?
