@@ -25,3 +25,8 @@ Any questions we need the client to answer can go here.
     - [X] How to resolve an alert. Expire after certain amount of time? Button to "resolve" it?
     - [X] Should we save alerts that are resolved, or delete them from database?
     - [X] Any value in a "snooze button" for alerts? 24 hour snooze? 1 hour snooze? Or just have "edit" available?
+
+- 4/21/2017
+    - [ ] What fields of an interaction can a staff member edit
+    - [ ] Can a staff member archive/delete an interaction
+    - [ ] Do you want an Alert to be attached to an Interaction or Task? Or is it a stand alone message?
