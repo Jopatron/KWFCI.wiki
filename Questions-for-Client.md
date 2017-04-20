@@ -21,11 +21,17 @@ Any questions we need the client to answer can go here.
     - [X] Clarify TODOS/Tasks
         - TODOS are fine to be called Tasks. It's like a group whiteboard, with tasks decided in a morning meeting.
     - [X] "Are alerts about the interactions, or just the next step within each interaction?"
+        - connected to interactions, not just next step property. Notes aren't clear on if they're also connected to tasks.
     - [X] "Are there ever multiple 'next step' to be taken?"
+        - 'next step' is just a written in string entry
     - [X] "Anything else for admin to adjust?", user stories for admin.
+        - Admins should be able to actually delete entries that are archived
     - [X] How to resolve an alert. Expire after certain amount of time? Button to "resolve" it?
+        - button to resolve alert, edit function to change the time alert is announced
     - [X] Should we save alerts that are resolved, or delete them from database?
+        - alerts can be deleted
     - [X] Any value in a "snooze button" for alerts? 24 hour snooze? 1 hour snooze? Or just have "edit" available?
+        - just have an edit where you can change the alert announcement date
 
 - 4/21/2017
     - [ ] What fields of an interaction can a staff member edit
