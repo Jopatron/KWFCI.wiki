@@ -36,4 +36,3 @@ Any questions we need the client to answer can go here.
 - 4/21/2017
     - [ ] What fields of an interaction can a staff member edit
     - [ ] Can a staff member archive/delete an interaction
-    - [ ] Do you want an Alert to be attached to an Interaction or Task? Or is it a stand alone message?
