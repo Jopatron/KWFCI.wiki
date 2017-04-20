@@ -19,6 +19,7 @@ Any questions we need the client to answer can go here.
 
 - 4/4/2017
     - [X] Clarify TODOS/Tasks
+        - TODOS are fine to be called Tasks. It's like a group whiteboard, with tasks decided in a morning meeting.
     - [X] "Are alerts about the interactions, or just the next step within each interaction?"
     - [X] "Are there ever multiple 'next step' to be taken?"
     - [X] "Anything else for admin to adjust?", user stories for admin.
