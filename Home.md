@@ -20,4 +20,5 @@ Eugene, OR
 [Exception tracking while on production](https://github.com/bugsnag/bugsnag-dotnet)
 
 [jQuery Data Tables with built in ajax filtered search box](https://datatables.net/)
+
 [Bootstrap third party datepicker](https://bootstrap-datepicker.readthedocs.io/en/latest/)
