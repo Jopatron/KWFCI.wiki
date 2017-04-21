@@ -17,4 +17,4 @@ Eugene, OR
 
 [adding alias to make git commands faster](https://superuser.com/questions/602872/how-do-i-modify-my-git-bash-profile-in-windows)
 
-[Exception tracking while on production] (https://github.com/bugsnag/bugsnag-dotnet)
+[Exception tracking while on production](https://github.com/bugsnag/bugsnag-dotnet)
