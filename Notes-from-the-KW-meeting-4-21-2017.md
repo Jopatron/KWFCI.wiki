@@ -6,7 +6,7 @@
 
 - have confirmation popup when archiving a broker
 
-- popups over separate pages for edit brokers in general
+- popups over separate pages for edit brokers and in general
 
 - Make date editable for interactions
 
@@ -14,7 +14,9 @@
 
 - Interaction Date doesn't need a time tracked, love calendar popup
 
-- Don't auto populate the date, No modal for new interaction
+- Don't auto populate the date
+
+- No modal for a new interaction
 
 - Like filtering interactions by staff member
 
@@ -29,7 +31,7 @@
 
 - Merge tasks and alerts
 - Give tasks due date and alert date
-- Critical alerts on every page
+- Critical alerts display on every page
 
 - OnBoarding requirements = list on New Brokers and Transfer brokers
 
