@@ -15,3 +15,6 @@ Sorry for the delay! I have attached the broker requirements checklist. Admin ne
 We love the title...so KW!!
 
 > Thank you, we are getting more and more excited!!!
+
+# 4/21 Email From Nicole
+> Thank you for all of your hard work on this program!! The 3 of you are just brilliant!
