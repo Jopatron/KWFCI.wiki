@@ -36,3 +36,6 @@ Any questions we need the client to answer can go here.
 - 4/21/2017
     - [ ] What fields of an interaction can a staff member edit
     - [ ] Can a staff member archive/delete an interaction
+
+- 5/12/2017
+    - [ ] How should we handle Onboarding task clutter in the database? Auto delete all onboarding tasks for a broker when they get to 100% complete, or provide a button when they get to 100% complete that says something like "Complete" that will delete them from the database and replace the list on the Broker's page that says "All Onboarding Tasks Completed"?
