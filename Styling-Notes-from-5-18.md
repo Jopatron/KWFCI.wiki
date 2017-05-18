@@ -18,6 +18,6 @@ New Message Modal
 Settings page  
 Admin navbar  
 
-Fix assign list
-Fix interaction change date “onclick” logic
-Figure out auto focus to notes/next step boxes
+Fix assign list  
+Fix interaction change date “onclick” logic  
+Figure out auto focus to notes/next step boxes  
