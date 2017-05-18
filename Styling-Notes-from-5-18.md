@@ -1,7 +1,7 @@
 Need Styling:
 
-Edit Task Modal
-New Task Modal
+Edit Task Modal  
+New Task Modal    
 Button uniformity: small block
 Button colors:
 	Green = new/create
